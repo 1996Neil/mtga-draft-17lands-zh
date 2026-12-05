@@ -1,0 +1,339 @@
+{
+  "datasets": {
+    "FRA_ArenaDirect_Sealed_All": {
+      "filename": "FRA_ArenaDirect_Sealed_All_Data.json.gz",
+      "hash": "a74c57c3376f55bcf9ad2297f961183036ece002655998932f45e9bc65f75e1f",
+      "size_kb": 202,
+      "start_date": "2026-09-29",
+      "end_date": "2026-11-01"
+    },
+    "FRA_ArenaDirect_Sealed_Top": {
+      "filename": "FRA_ArenaDirect_Sealed_Top_Data.json.gz",
+      "hash": "82ebf32e393621cc5dac76a36eff3f781882ba00e145eca1cf6c7e195c1713fc",
+      "size_kb": 96,
+      "start_date": "2026-09-29",
+      "end_date": "2026-11-01"
+    },
+    "FRA_ContenderDraft_All": {
+      "filename": "FRA_ContenderDraft_All_Data.json.gz",
+      "hash": "1c2cee6700cc1b6673f5412d901ba0e7c35fedda0056166720287bce053c1ea0",
+      "size_kb": 161,
+      "start_date": "2026-09-29",
+      "end_date": "2026-11-06"
+    },
+    "FRA_ContenderDraft_Top": {
+      "filename": "FRA_ContenderDraft_Top_Data.json.gz",
+      "hash": "f95557673dc54e9edec726e3edee981eca2ebda154e3db3f3c0846d025f9cc51",
+      "size_kb": 96,
+      "start_date": "2026-09-29",
+      "end_date": "2026-11-06"
+    },
+    "FRA_PickTwoDraft_All": {
+      "filename": "FRA_PickTwoDraft_All_Data.json.gz",
+      "hash": "90631c17b16fcb1df1023ff3dff4243cc0ef2d26f8ca75716dd0c85f8f69bdc7",
+      "size_kb": 202,
+      "start_date": "2026-09-29",
+      "end_date": "2026-11-06"
+    },
+    "FRA_PickTwoDraft_Top": {
+      "filename": "FRA_PickTwoDraft_Top_Data.json.gz",
+      "hash": "7cc11b38a471ceca8409fae82d9e63535c29cd0c5896d8ea87893b4bc9f0b23f",
+      "size_kb": 107,
+      "start_date": "2026-09-29",
+      "end_date": "2026-11-06"
+    },
+    "FRA_PremierDraft_All": {
+      "filename": "FRA_PremierDraft_All_Data.json.gz",
+      "hash": "405d6093da4541b8362c083f6935ca1b924ea13f3984faf714a9f97398e9bb98",
+      "size_kb": 254,
+      "start_date": "2026-09-29",
+      "end_date": "2026-12-02"
+    },
+    "FRA_PremierDraft_Top": {
+      "filename": "FRA_PremierDraft_Top_Data.json.gz",
+      "hash": "85aed42ac59d1e71519c3d0eab9200c063918dc2eb115a86a65a182860167379",
+      "size_kb": 113,
+      "start_date": "2026-09-29",
+      "end_date": "2026-12-02"
+    },
+    "FRA_QuickDraft_All": {
+      "filename": "FRA_QuickDraft_All_Data.json.gz",
+      "hash": "165483a10bd8a3f05f8c4e9e391db00c4ca79bddd9cb4a641e8daa67dd1da00c",
+      "size_kb": 189,
+      "start_date": "2026-09-29",
+      "end_date": "2026-11-06"
+    },
+    "FRA_QuickDraft_Top": {
+      "filename": "FRA_QuickDraft_Top_Data.json.gz",
+      "hash": "c99be8b3424c82978988d8a857de5a6746b46dfa03126594c676fbe36f59b561",
+      "size_kb": 96,
+      "start_date": "2026-09-29",
+      "end_date": "2026-11-06"
+    },
+    "FRA_TradDraft_All": {
+      "filename": "FRA_TradDraft_All_Data.json.gz",
+      "hash": "09d11701c7c0a2cdc997f8da671bdcbce0c289d151581a17212762138139d442",
+      "size_kb": 183,
+      "start_date": "2026-09-29",
+      "end_date": "2026-11-06"
+    },
+    "FRA_TradDraft_Top": {
+      "filename": "FRA_TradDraft_Top_Data.json.gz",
+      "hash": "f510ed1f75ecedd24d8ebc510ef339d4bc18e9f31d8a5349f512a55bb4e1dda9",
+      "size_kb": 105,
+      "start_date": "2026-09-29",
+      "end_date": "2026-11-06"
+    },
+    "Y26FRA_PremierDraft_All": {
+      "filename": "Y26FRA_PremierDraft_All_Data.json.gz",
+      "hash": "dc286c9ddc750121eeaeb464281ed3d37f5befc22e40116a3e0415a198f38647",
+      "size_kb": 182,
+      "start_date": "2026-10-13",
+      "end_date": "2026-11-02"
+    },
+    "Y26FRA_PremierDraft_Top": {
+      "filename": "Y26FRA_PremierDraft_Top_Data.json.gz",
+      "hash": "3a867e94876b786d34a9272f782107c494b97be23bbfff01e9ec05c679403c4a",
+      "size_kb": 115,
+      "start_date": "2026-10-13",
+      "end_date": "2026-11-02"
+    },
+    "Cube - Powered_PremierDraft_All": {
+      "filename": "Cube - Powered_PremierDraft_All_Data.json.gz",
+      "hash": "86068ae35ab9becc67d92ac70cd1d6c3965454415df13640bbd875e30d3ff561",
+      "size_kb": 369,
+      "start_date": "2026-10-20",
+      "end_date": "2026-11-06"
+    },
+    "Cube - Powered_PremierDraft_Top": {
+      "filename": "Cube - Powered_PremierDraft_Top_Data.json.gz",
+      "hash": "1016928c413f8ebd3e2568fb347f84146b94ab5674bf8fda8015dc1a5e867cd2",
+      "size_kb": 179,
+      "start_date": "2026-10-20",
+      "end_date": "2026-11-06"
+    },
+    "Cube - Powered_TradDraft_All": {
+      "filename": "Cube - Powered_TradDraft_All_Data.json.gz",
+      "hash": "1adccca1f36e8f984bde43fefffadc6e7add6330bfa8d888e77488132f6b7dfb",
+      "size_kb": 228,
+      "start_date": "2026-10-20",
+      "end_date": "2026-11-06"
+    },
+    "MID_PremierDraft_All": {
+      "filename": "MID_PremierDraft_All_Data.json.gz",
+      "hash": "35498940d61b5229d1b15f7fff2a8b4ecd885ef5a51b46829c3afd6738d402bd",
+      "size_kb": 199,
+      "start_date": "2021-09-16",
+      "end_date": "2026-11-02"
+    },
+    "MID_PremierDraft_Top": {
+      "filename": "MID_PremierDraft_Top_Data.json.gz",
+      "hash": "82865be3ab36329fcd0b7594d447dfef94d572d649b30c9569cf6301b99156b0",
+      "size_kb": 93,
+      "start_date": "2021-09-16",
+      "end_date": "2026-11-02"
+    },
+    "PIO_PremierDraft_All": {
+      "filename": "PIO_PremierDraft_All_Data.json.gz",
+      "hash": "61c71e998e61c9fd941f7b19e074ba0068b9cf470b4e84b097f4999cd980810f",
+      "size_kb": 266,
+      "start_date": "2024-12-10",
+      "end_date": "2026-11-06"
+    },
+    "PIO_PremierDraft_Top": {
+      "filename": "PIO_PremierDraft_Top_Data.json.gz",
+      "hash": "c8492e8f37c31b55b8870e94237f719e20142fe706931c50e659fc66002670ae",
+      "size_kb": 133,
+      "start_date": "2024-12-10",
+      "end_date": "2026-11-06"
+    },
+    "EOE_ArenaDirect_Sealed_All": {
+      "filename": "EOE_ArenaDirect_Sealed_All_Data.json.gz",
+      "hash": "8071474c1c8d372baf237a2077412e5922b389f7f55feed8b533ccf33c1e0f18",
+      "size_kb": 165,
+      "start_date": "2025-07-29",
+      "end_date": "2026-11-06"
+    },
+    "EOE_ArenaDirect_Sealed_Top": {
+      "filename": "EOE_ArenaDirect_Sealed_Top_Data.json.gz",
+      "hash": "4f5100e77d2e5727c3e2cacf96d6150a9e7ee37476d20c7e742715d04c4b9768",
+      "size_kb": 98,
+      "start_date": "2025-07-29",
+      "end_date": "2026-11-06"
+    },
+    "BLB_QuickDraft_All": {
+      "filename": "BLB_QuickDraft_All_Data.json.gz",
+      "hash": "7eb0f30d09481f8ca989ea9dbfa96f6ef31adaf85df988f38888f65f2dbd1f6f",
+      "size_kb": 194,
+      "start_date": "2024-07-30",
+      "end_date": "2026-11-18"
+    },
+    "BLB_QuickDraft_Top": {
+      "filename": "BLB_QuickDraft_Top_Data.json.gz",
+      "hash": "2fd39df2abdec0e863fb78c60c41576cfa68697cb5dafdf0f791d1dbb50e9d0d",
+      "size_kb": 92,
+      "start_date": "2024-07-30",
+      "end_date": "2026-11-18"
+    },
+    "TRK_ContenderDraft_All": {
+      "filename": "TRK_ContenderDraft_All_Data.json.gz",
+      "hash": "d812943b714dc8435d4400257f52b161e28942c358bd9c4a86268bee39721fdc",
+      "size_kb": 150,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_ContenderDraft_Top": {
+      "filename": "TRK_ContenderDraft_Top_Data.json.gz",
+      "hash": "4e303350ccb31497a608f79e22aa9573c10a790244a5d2e0bea3e0ef01ce6338",
+      "size_kb": 107,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_PickTwoDraft_All": {
+      "filename": "TRK_PickTwoDraft_All_Data.json.gz",
+      "hash": "03930662cc5856e31e2311e821ca91678863ae33d14fdcf8eb00049bf9f051b0",
+      "size_kb": 199,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_PickTwoDraft_Top": {
+      "filename": "TRK_PickTwoDraft_Top_Data.json.gz",
+      "hash": "8d9eca2fca25bc09d0c896b10b31b17047d151fc8b2ea6b01cc1389633661dd2",
+      "size_kb": 118,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_PremierDraft_All": {
+      "filename": "TRK_PremierDraft_All_Data.json.gz",
+      "hash": "40c8e8d7f3570fc46cacb02b940d5e1df72c649277e337f971f7357eb8de2ad8",
+      "size_kb": 239,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_PremierDraft_Top": {
+      "filename": "TRK_PremierDraft_Top_Data.json.gz",
+      "hash": "38783911242cabaa8d6420595a3959cb666616cd7d6fc966830d60700d8e83b6",
+      "size_kb": 124,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_Sealed_All": {
+      "filename": "TRK_Sealed_All_Data.json.gz",
+      "hash": "9992691e8b5af9690979710dd3f2d790e44f6c678f0480c02a00ee21b4ed1581",
+      "size_kb": 172,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_Sealed_Top": {
+      "filename": "TRK_Sealed_Top_Data.json.gz",
+      "hash": "22fc9bbdf23a6cdede26c689c225fe818700ea3aef7f5af7cfec93b3a1f8d5cb",
+      "size_kb": 109,
+      "start_date": "2026-11-10",
+      "end_date": "2026-11-12"
+    },
+    "TRK_TradDraft_All": {
+      "filename": "TRK_TradDraft_All_Data.json.gz",
+      "hash": "d35fd2bb2c209b1129813a7fd8c0ff625805e42d04aefe24ab31f1e99fdcf05f",
+      "size_kb": 172,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_TradDraft_Top": {
+      "filename": "TRK_TradDraft_Top_Data.json.gz",
+      "hash": "a653c3ae2d8bf20591adae9b0bcebc48660419262505c176feaa8056e13aba9e",
+      "size_kb": 116,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_TradSealed_All": {
+      "filename": "TRK_TradSealed_All_Data.json.gz",
+      "hash": "f7ecb46ff91fd9c0febb969a5b7ecef835eb486840d8caf505a0ff1ea4e453a1",
+      "size_kb": 118,
+      "start_date": "2026-11-10",
+      "end_date": "2026-11-24"
+    },
+    "TRK_TradSealed_Top": {
+      "filename": "TRK_TradSealed_Top_Data.json.gz",
+      "hash": "957eb5ad7b1f5410b89a89f5ab793f26c782f8d69d2605ed61c55b7ff00ccc90",
+      "size_kb": 107,
+      "start_date": "2026-11-10",
+      "end_date": "2026-11-12"
+    },
+    "TDM_PremierDraft_All": {
+      "filename": "TDM_PremierDraft_All_Data.json.gz",
+      "hash": "9d7cfc234adf41f72a521d34116abb45e3a762e9c23ffb0da714c9ddc4ec6118",
+      "size_kb": 233,
+      "start_date": "2025-04-08",
+      "end_date": "2026-11-22"
+    },
+    "TDM_PremierDraft_Top": {
+      "filename": "TDM_PremierDraft_Top_Data.json.gz",
+      "hash": "c044539294fd2a0cbd1ed55898beb408db48bdf2debcfb01b3e1e54dbf70ee74",
+      "size_kb": 108,
+      "start_date": "2025-04-08",
+      "end_date": "2026-11-22"
+    },
+    "TRK_ArenaDirect_Sealed_All": {
+      "filename": "TRK_ArenaDirect_Sealed_All_Data.json.gz",
+      "hash": "e2cb47e53c13b7fb58f95324ce2382c39d35638f86eee55bf736f25dc3d50a22",
+      "size_kb": 178,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_ArenaDirect_Sealed_Top": {
+      "filename": "TRK_ArenaDirect_Sealed_Top_Data.json.gz",
+      "hash": "99b680a00263e77f861b8e9dcfa8df11c68d48ab376d0f71c2cb4b32de728185",
+      "size_kb": 107,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-05"
+    },
+    "TRK_QuickDraft_Top": {
+      "filename": "TRK_QuickDraft_Top_Data.json.gz",
+      "hash": "5374d8442cc173b884d72850793b35ad659ce61ff14f66439de125c1e3232112",
+      "size_kb": 107,
+      "start_date": "2026-11-10",
+      "end_date": "2026-11-28"
+    },
+    "TRK_QuickDraft_All": {
+      "filename": "TRK_QuickDraft_All_Data.json.gz",
+      "hash": "197dc3825bde46767b8f8fd43352e758231520f2856c0961b29b444f01b6b11b",
+      "size_kb": 170,
+      "start_date": "2026-11-10",
+      "end_date": "2026-11-28"
+    },
+    "ECL_QuickDraft_All": {
+      "filename": "ECL_QuickDraft_All_Data.json.gz",
+      "hash": "78a60bc68368ac61cf26bd22ebe862f01f1769e705a67af832f125cda00f1004",
+      "size_kb": 192,
+      "start_date": "2026-01-20",
+      "end_date": "2026-12-05"
+    },
+    "ECL_QuickDraft_Top": {
+      "filename": "ECL_QuickDraft_Top_Data.json.gz",
+      "hash": "ce8d7500a09c5bc398bba1d060aa8a714e0316063cab269192b03f488bb81883",
+      "size_kb": 94,
+      "start_date": "2026-01-20",
+      "end_date": "2026-12-05"
+    },
+    "KHM_PremierDraft_All": {
+      "filename": "KHM_PremierDraft_All_Data.json.gz",
+      "hash": "f31d757f87b391d27c205017009ee14ac3cb1b6f6bbe2e98813e58c2dc911927",
+      "size_kb": 228,
+      "start_date": "2021-01-27",
+      "end_date": "2026-12-05"
+    },
+    "KHM_PremierDraft_Top": {
+      "filename": "KHM_PremierDraft_Top_Data.json.gz",
+      "hash": "02566f4bba4b6c636f64649ee035fd07789c4e8b96ffc1602ca61708be6c83a5",
+      "size_kb": 93,
+      "start_date": "2021-01-27",
+      "end_date": "2026-12-05"
+    }
+  },
+  "updated_at": "2026-12-05T18:39:51.528284+00:00",
+  "active_sets": [
+    "TRK",
+    "ECL",
+    "KHM"
+  ]
+}
