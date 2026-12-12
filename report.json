@@ -1,0 +1,560 @@
+{
+  "pipeline_run": {
+    "started_at": "2026-12-12T03:04:43.003086+00:00",
+    "completed_at": "2026-12-12T03:33:38.581822+00:00",
+    "duration_sec": 1735.6,
+    "status": "SUCCESS"
+  },
+  "api_stats": {
+    "total_requests": 219,
+    "failed_requests": 0,
+    "cached_requests": 24
+  },
+  "intent": {
+    "scheduled_events": {
+      "TRK": {
+        "formats": [
+          "ArenaDirect_Sealed",
+          "ContenderDraft",
+          "PickTwoDraft",
+          "PremierDraft",
+          "QuickDraft",
+          "TradDraft"
+        ],
+        "start_date": "2026-11-10"
+      },
+      "ONE": {
+        "formats": [
+          "PremierDraft"
+        ],
+        "start_date": "2026-12-08"
+      }
+    },
+    "archetypes_targeted": [
+      "All Decks",
+      "W",
+      "U",
+      "B",
+      "R",
+      "G",
+      "WU",
+      "UB",
+      "BR",
+      "RG",
+      "WG",
+      "WB",
+      "UR",
+      "BG",
+      "WR",
+      "UG",
+      "WUB",
+      "UBR",
+      "BRG",
+      "WRG",
+      "WUG",
+      "WBR",
+      "URG",
+      "WBG",
+      "WUR",
+      "UBG",
+      "WUBR",
+      "UBRG",
+      "WBRG",
+      "WURG",
+      "WUBG",
+      "WUBRG"
+    ],
+    "user_types_targeted": [
+      "All",
+      "Top"
+    ]
+  },
+  "execution_summary": {
+    "formats_updated": 14,
+    "formats_skipped": 0,
+    "total_output_kb": 2162,
+    "total_cards_rated": 19158,
+    "total_errors": 0,
+    "total_warnings": 42
+  },
+  "warehouse_state": {
+    "total_available_datasets": 49,
+    "available_keys": [
+      "FRA_ArenaDirect_Sealed_All",
+      "FRA_ArenaDirect_Sealed_Top",
+      "FRA_ContenderDraft_All",
+      "FRA_ContenderDraft_Top",
+      "FRA_PickTwoDraft_All",
+      "FRA_PickTwoDraft_Top",
+      "FRA_PremierDraft_All",
+      "FRA_PremierDraft_Top",
+      "FRA_QuickDraft_All",
+      "FRA_QuickDraft_Top",
+      "FRA_TradDraft_All",
+      "FRA_TradDraft_Top",
+      "Y26FRA_PremierDraft_All",
+      "Y26FRA_PremierDraft_Top",
+      "Cube - Powered_PremierDraft_All",
+      "Cube - Powered_PremierDraft_Top",
+      "Cube - Powered_TradDraft_All",
+      "MID_PremierDraft_All",
+      "MID_PremierDraft_Top",
+      "PIO_PremierDraft_All",
+      "PIO_PremierDraft_Top",
+      "EOE_ArenaDirect_Sealed_All",
+      "EOE_ArenaDirect_Sealed_Top",
+      "BLB_QuickDraft_All",
+      "BLB_QuickDraft_Top",
+      "TRK_ContenderDraft_All",
+      "TRK_ContenderDraft_Top",
+      "TRK_PickTwoDraft_All",
+      "TRK_PickTwoDraft_Top",
+      "TRK_PremierDraft_All",
+      "TRK_PremierDraft_Top",
+      "TRK_Sealed_All",
+      "TRK_Sealed_Top",
+      "TRK_TradDraft_All",
+      "TRK_TradDraft_Top",
+      "TRK_TradSealed_All",
+      "TRK_TradSealed_Top",
+      "TDM_PremierDraft_All",
+      "TDM_PremierDraft_Top",
+      "TRK_ArenaDirect_Sealed_All",
+      "TRK_ArenaDirect_Sealed_Top",
+      "TRK_QuickDraft_Top",
+      "TRK_QuickDraft_All",
+      "ECL_QuickDraft_All",
+      "ECL_QuickDraft_Top",
+      "KHM_PremierDraft_All",
+      "KHM_PremierDraft_Top",
+      "ONE_PremierDraft_All",
+      "ONE_PremierDraft_Top"
+    ]
+  },
+  "datasets_updated": [
+    {
+      "set": "TRK",
+      "format": "ArenaDirect_Sealed",
+      "user_group": "All",
+      "filename": "TRK_ArenaDirect_Sealed_All_Data.json.gz",
+      "size_kb": 186,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 81790,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "ArenaDirect_Sealed",
+      "user_group": "Top",
+      "filename": "TRK_ArenaDirect_Sealed_Top_Data.json.gz",
+      "size_kb": 109,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 0,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "ContenderDraft",
+      "user_group": "All",
+      "filename": "TRK_ContenderDraft_All_Data.json.gz",
+      "size_kb": 154,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 16003,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "ContenderDraft",
+      "user_group": "Top",
+      "filename": "TRK_ContenderDraft_Top_Data.json.gz",
+      "size_kb": 109,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 0,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "PickTwoDraft",
+      "user_group": "All",
+      "filename": "TRK_PickTwoDraft_All_Data.json.gz",
+      "size_kb": 210,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 104667,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "PickTwoDraft",
+      "user_group": "Top",
+      "filename": "TRK_PickTwoDraft_Top_Data.json.gz",
+      "size_kb": 120,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 9869,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "PremierDraft",
+      "user_group": "All",
+      "filename": "TRK_PremierDraft_All_Data.json.gz",
+      "size_kb": 253,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 415480,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "PremierDraft",
+      "user_group": "Top",
+      "filename": "TRK_PremierDraft_Top_Data.json.gz",
+      "size_kb": 126,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 52624,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "QuickDraft",
+      "user_group": "All",
+      "filename": "TRK_QuickDraft_All_Data.json.gz",
+      "size_kb": 181,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 67979,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "QuickDraft",
+      "user_group": "Top",
+      "filename": "TRK_QuickDraft_Top_Data.json.gz",
+      "size_kb": 109,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 0,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "TradDraft",
+      "user_group": "All",
+      "filename": "TRK_TradDraft_All_Data.json.gz",
+      "size_kb": 181,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 56866,
+      "status": "success"
+    },
+    {
+      "set": "TRK",
+      "format": "TradDraft",
+      "user_group": "Top",
+      "filename": "TRK_TradDraft_Top_Data.json.gz",
+      "size_kb": 119,
+      "card_count": 1382,
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-12",
+      "game_count": 6830,
+      "status": "success"
+    },
+    {
+      "set": "ONE",
+      "format": "PremierDraft",
+      "user_group": "All",
+      "filename": "ONE_PremierDraft_All_Data.json.gz",
+      "size_kb": 200,
+      "card_count": 1287,
+      "start_date": "2023-02-07",
+      "end_date": "2026-12-12",
+      "game_count": 963313,
+      "status": "success"
+    },
+    {
+      "set": "ONE",
+      "format": "PremierDraft",
+      "user_group": "Top",
+      "filename": "ONE_PremierDraft_Top_Data.json.gz",
+      "size_kb": 105,
+      "card_count": 1287,
+      "start_date": "2023-02-07",
+      "end_date": "2026-12-12",
+      "game_count": 117446,
+      "status": "success"
+    }
+  ],
+  "datasets_skipped": [],
+  "errors": [],
+  "warnings": [
+    {
+      "time": "2026-12-12T03:04:43.747121+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (On the Edge)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747288+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping MTGpile event with unresolved set: Artifacts Remix (Flashback Premier Draft)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747319+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Arena Championship Qualifier Weekend (Sealed)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747354+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (TMNT Bot Draft)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747402+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Momir)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747423+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Jump In!)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747462+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Traditional Sealed (Factionalized)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747481+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (On the Edge)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747514+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Arena Championship Qualifier Weekend (Sealed)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747533+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Into the Future)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747556+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Alchemy Draft"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747599+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Arena Limited Championship Qualifiers"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747625+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Cascade Draft)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747643+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: No-Entry-Fee Phantom Draft"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747666+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Phantom Sealed)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747692+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Jump In!"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747746+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Foundations + Marvel)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747766+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Arena Championship Qualifier Weekend (Sealed)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747793+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Momir)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747849+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Marvel Bot Draft)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747916+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping MTGpile event with unresolved set: The Hobbit + Tales of Middle-earth (Sealed Best-of-One)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747938+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Foundations + Middle-earth)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747956+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Mixed-Up Premier Draft"
+    },
+    {
+      "time": "2026-12-12T03:04:43.747984+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Limited Open"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748017+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Arena Championship Qualifier Weekend (Sealed)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748082+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Arena Limited Championship Qualifiers"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748099+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Alchemy Bot Draft"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748147+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Reality Fracture Omniscience Draft"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748168+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Reality Fracture Bot Draft)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748234+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (On the Edge)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748260+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Arena Championship Qualifier Weekend (Sealed)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748280+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Flashback Premier Draft (Abominable All-Stars)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748297+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Arena Limited Championship Qualifiers"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748335+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Star Trek Omniscience Draft"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748360+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Momir)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748405+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping MTGpile event with unresolved set: Arena Powered Cube (Arena Direct)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748426+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Pick-Two Arena Powered Cube"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748460+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Star Trek Bot Draft)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748477+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Mixed-Up Premier Draft"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748493+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Arena Limited Championship"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748510+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Arena Championship Qualifier Play-In (Sealed BO1, bonus)"
+    },
+    {
+      "time": "2026-12-12T03:04:43.748539+00:00",
+      "level": "WARNING",
+      "logger": "server.events",
+      "message": "Skipping unsupported MTGpile event: Midweek Magic (Golden Pack Sealed)"
+    }
+  ]
+}
